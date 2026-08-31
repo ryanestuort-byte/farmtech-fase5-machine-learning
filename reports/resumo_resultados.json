@@ -1,0 +1,69 @@
+{
+  "participants": [
+    {
+      "name": "Ryan Pablo Correa de Paula",
+      "rm": "570587"
+    },
+    {
+      "name": "Matheus Kauã da Silva",
+      "rm": "569379"
+    }
+  ],
+  "dataset": {
+    "sha256": "07b3335f497e08e705b5835ee334426ac16cb24732c1bfaa994254d39f771b1b",
+    "rows": 156,
+    "crops": 4,
+    "unique_environments": 39,
+    "train_rows": 124,
+    "test_rows": 32,
+    "train_groups": 31,
+    "test_groups": 8,
+    "target_unit": "unidade original de Yield (não validada)"
+  },
+  "clustering": {
+    "k": 5,
+    "silhouette": 0.3516663305293677,
+    "ward_ari": 0.8390575079872205,
+    "minimum_seed_ari": 1.0,
+    "outlier_environments": 3,
+    "yield_iqr_outliers": 1
+  },
+  "selected_algorithm": "Random Forest",
+  "best_including_baselines_cv": "Random Forest",
+  "selected_hyperparameters": {
+    "model__max_depth": null,
+    "model__min_samples_leaf": 1
+  },
+  "test": {
+    "modelo": "Random Forest",
+    "MAE": 3338.557656249999,
+    "RMSE": 4781.444783913628,
+    "R2": 0.9952526945182989,
+    "selecionado_por_CV": true
+  },
+  "crop_baseline_test": {
+    "modelo": "Referência: média por cultura",
+    "MAE": 4077.381048387096,
+    "RMSE": 5427.702621532314,
+    "R2": 0.9938826831007503,
+    "selecionado_por_CV": false
+  },
+  "bootstrap_mae_95": [
+    2383.826093749999,
+    4241.501187499998
+  ],
+  "bootstrap_improvement_95": [
+    185.45789793346927,
+    1354.8583169102778
+  ],
+  "model_size_bytes": 2313877,
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.1",
+    "scipy": "1.16.1",
+    "scikit-learn": "1.7.1",
+    "matplotlib": "3.10.5",
+    "seaborn": "0.13.2",
+    "joblib": "1.5.1"
+  }
+}

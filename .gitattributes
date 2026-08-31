@@ -1,0 +1,2 @@
+# Preserve o CSV original byte a byte, inclusive suas quebras de linha.
+data/crop_yield.csv -text
