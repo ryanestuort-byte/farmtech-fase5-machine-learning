@@ -16,17 +16,18 @@
 - [x] Gráfico, capturas e justificativa para São Paulo.
 - [x] Roteiros para os dois vídeos, cada um com alvo de 4min30s.
 - [x] Novo repositório público criado, separado de entregas anteriores: [farmtech-fase5-machine-learning](https://github.com/ryanestuort-byte/farmtech-fase5-machine-learning).
+- [x] Conteúdo publicado na raiz da branch `main`: notebook executado, `data`, `src`, `models`, `reports`, `docs`, scripts e testes; sem ambiente virtual, credenciais ou caches.
+- [x] Repositório e notebook acessíveis sem login; cópia pública clonada e validada com 15 testes aprovados.
 
 ## Ainda depende do grupo
 
 - [ ] Conferir o prazo exato da atividade no portal.
 - [ ] Confirmar com professor/dicionário do dataset as unidades de Yield e precipitação. Até lá, manter o aviso no relatório.
 - [ ] Confirmar a permissão de redistribuir o CSV disponibilizado no portal.
-- [ ] Subir o conteúdo da pasta `farmtech-fase5` na raiz, incluindo notebook executado, `data`, `src`, `models`, `reports` e `docs`. Não subir `.venv`, credenciais ou caches.
 - [ ] Gravar vídeo 1: ML, até 5 minutos, YouTube **não listado**.
 - [ ] Gravar vídeo 2: calculadora AWS, até 5 minutos, YouTube **não listado**.
 - [ ] Inserir **os dois links reais** nas seções correspondentes do README.
-- [ ] Testar GitHub, notebook e os dois vídeos em janela sem login.
+- [ ] Testar os dois vídeos em janela sem login.
 - [ ] Executar `python scripts/execute_notebook.py` e `python -m pytest -q` após qualquer mudança de código.
 - [ ] Enviar no portal o link do novo repositório conforme os campos da atividade.
 - [ ] Finalizar tudo **antes do prazo** e não fazer novos commits após a data de entrega.
