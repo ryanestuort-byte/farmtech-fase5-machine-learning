@@ -18,6 +18,7 @@ Data: 31/08/2026. Execução local com Python 3.12 em macOS ARM64; dependências
 - Publicação em novo [repositório público no GitHub](https://github.com/ryanestuort-byte/farmtech-fase5-machine-learning), na branch `main`, com 49 arquivos versionados e sem ambiente virtual ou caches.
 - Acesso sem login confirmado ao README e à visualização do notebook executado, incluindo resultados e conclusões.
 - Cópia do repositório clonada sem credenciais: **15 testes aprovados**, CSV idêntico ao original fornecido e hash SHA-256 preservado.
+- Em 01/09/2026, os dois vídeos foram localizados no canal `Ryan pablo Corrêa de paula`, com títulos e durações corretos, visibilidade **Não listado** e reprodução confirmada sem login.
 
 ## Limites da verificação
 

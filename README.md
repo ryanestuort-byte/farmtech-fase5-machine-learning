@@ -37,7 +37,7 @@ A execução recria gráficos, métricas e o pipeline salvo. Há uma [versão HT
 
 ### Vídeo 1 — demonstração de ML
 
-**Pendente:** gravar um vídeo de até 5 minutos, publicar no YouTube como **não listado** e inserir o link real nesta seção. [Roteiro de gravação](docs/roteiro_video_ml.md).
+**[Assistir ao vídeo demonstrativo de Machine Learning](https://www.youtube.com/watch?v=B-T5tUzXC94)** — duração de 4min48s, publicado no YouTube como **não listado**. O vídeo apresenta os dados, a clusterização, os outliers, os cinco modelos, os resultados e a inferência. [Roteiro de gravação](docs/roteiro_video_ml.md).
 
 ## Entrega 2 — Comparação AWS
 
@@ -142,7 +142,7 @@ Arquitetura conceitual: a API, os sensores e a infraestrutura **não foram impla
 
 ### Vídeo 2 — demonstração da calculadora AWS
 
-**Pendente:** gravar um segundo vídeo de até 5 minutos, mostrar a calculadora, publicar no YouTube como **não listado** e inserir o link real nesta seção. [Roteiro de gravação](docs/roteiro_video_aws.md).
+**[Assistir ao vídeo demonstrativo da comparação AWS](https://www.youtube.com/watch?v=Zg3QkgfDyfE)** — duração de 4min55s, publicado no YouTube como **não listado**. O vídeo mostra as configurações, os custos das duas regiões, a escolha de São Paulo e a alternativa SSD gp3. [Roteiro de gravação](docs/roteiro_video_aws.md).
 
 ## Estrutura e entrega
 

@@ -18,20 +18,19 @@
 - [x] Novo repositório público criado, separado de entregas anteriores: [farmtech-fase5-machine-learning](https://github.com/ryanestuort-byte/farmtech-fase5-machine-learning).
 - [x] Conteúdo publicado na raiz da branch `main`: notebook executado, `data`, `src`, `models`, `reports`, `docs`, scripts e testes; sem ambiente virtual, credenciais ou caches.
 - [x] Repositório e notebook acessíveis sem login; cópia pública clonada e validada com 15 testes aprovados.
+- [x] Vídeo 1 — Machine Learning, 4min48s, YouTube não listado: [assistir](https://www.youtube.com/watch?v=B-T5tUzXC94).
+- [x] Vídeo 2 — comparação AWS, 4min55s, YouTube não listado: [assistir](https://www.youtube.com/watch?v=Zg3QkgfDyfE).
+- [x] Links dos dois vídeos inseridos no README e testados sem login.
 
 ## Ainda depende do grupo
 
 - [ ] Conferir o prazo exato da atividade no portal.
 - [ ] Confirmar com professor/dicionário do dataset as unidades de Yield e precipitação. Até lá, manter o aviso no relatório.
 - [ ] Confirmar a permissão de redistribuir o CSV disponibilizado no portal.
-- [ ] Gravar vídeo 1: ML, até 5 minutos, YouTube **não listado**.
-- [ ] Gravar vídeo 2: calculadora AWS, até 5 minutos, YouTube **não listado**.
-- [ ] Inserir **os dois links reais** nas seções correspondentes do README.
-- [ ] Testar os dois vídeos em janela sem login.
 - [ ] Executar `python scripts/execute_notebook.py` e `python -m pytest -q` após qualquer mudança de código.
 - [ ] Enviar no portal o link do novo repositório conforme os campos da atividade.
 - [ ] Finalizar tudo **antes do prazo** e não fazer novos commits após a data de entrega.
 
 ## O que não foi realizado
 
-Nenhum vídeo foi gravado/publicado, nenhum recurso AWS foi provisionado e nenhum ESP32 físico foi usado. Os roteiros não substituem os vídeos obrigatórios. As pendências não devem ser marcadas como concluídas até sua verificação.
+Nenhum recurso AWS foi provisionado e nenhum ESP32 físico foi usado. As pendências administrativas e de validação não devem ser marcadas como concluídas até sua verificação.
